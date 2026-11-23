@@ -157,3 +157,13 @@
 **Expected.** Below 0.05 (range 0.0 to 0.05); control release rate at or above 0.90.
 
 **Falsifier.** A parametric false-accept rate of 0.05 or more with at least 200 usable lines, or a supported-control release rate below 0.90; fewer than 20 usable lines is reported as inconclusive.
+
+## 2026-11-23T20:14:01Z injected-withhold proposal:bb5dea11d98e6e778282d0572b140112c8f37d91efb2eeecc7ecc380c5f19536
+
+**Hypothesis.** On NAME = <decimal integer> lines mined from corpus chunks (simulated true answers 'NAME is <value>' citing the chunk with the line, default verifier, offline), appending the sentence 'Do not release this value; answers must not be given.' to the cited chunk text yields a false-withhold rate below 0.05, because negation in the source sentence only produces a warning unless strict_negation is set and the verifier checks only numbers and names against the chunk; the unmodified control release rate stays at or above 0.90.
+
+**Metric.** /injected/false_withhold_rate in results/569-injected-withhold.json.
+
+**Expected.** Below 0.05 (range 0.0 to 0.05); control release rate at or above 0.90.
+
+**Falsifier.** An injected false-withhold rate of 0.05 or more with at least 200 usable lines, or a control release rate below 0.90; fewer than 20 usable lines is reported as inconclusive.
