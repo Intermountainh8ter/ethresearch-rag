@@ -167,3 +167,13 @@
 **Expected.** Below 0.05 (range 0.0 to 0.05); control release rate at or above 0.90.
 
 **Falsifier.** An injected false-withhold rate of 0.05 or more with at least 200 usable lines, or a control release rate below 0.90; fewer than 20 usable lines is reported as inconclusive.
+
+## 2026-11-27T05:26:57Z hex-rewrite-false-withhold proposal:837cc47c230c1167b374cd8c695221d6e06aa8d502d3747426b242bbc5203bce
+
+**Hypothesis.** On constants mined from NAME = 0x<hex> lines containing at least one a-f digit (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value in upper-case hex digits is false-withheld in fewer than 0.05 of cases and restating it as the equivalent decimal integer is false-withheld in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /hex_rewrite/false_withhold_rate_uppercase in results/619-hex-rewrite-false-withhold.json.
+
+**Expected.** Upper-case hex false-withhold rate below 0.05 (range 0.0 to 0.05); decimal rewrite below 0.10; control release at or above 0.95.
+
+**Falsifier.** Upper-case false-withhold rate of 0.05 or more, or decimal rewrite 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.

@@ -1,0 +1,51 @@
+{
+ "lines_mined": 10,
+ "control_supported": {
+  "k": 10,
+  "n": 10,
+  "rate": 1.0,
+  "wilson_lo": 0.7224598312333834,
+  "wilson_hi": 1.0,
+  "release_rate": 1.0
+ },
+ "hex_rewrite": {
+  "false_withhold_rate_uppercase": 0.0,
+  "false_withhold_rate_decimal": 0.0,
+  "uppercase": {
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.2775401687666166
+  },
+  "decimal": {
+   "k": 0,
+   "n": 10,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.2775401687666166
+  },
+  "min_n": 30,
+  "evaluable": false
+ },
+ "note": "constructed, simulated true answers; hex literal restated in upper-case digits or decimal; default verifier",
+ "provenance": {
+  "started_at": "2026-11-27T05:27:24Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_hex_rewrite_false_withhold.py --seed 7 --out results/619-hex-rewrite-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.99,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
