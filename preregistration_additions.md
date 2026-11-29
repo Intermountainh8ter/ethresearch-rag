@@ -177,3 +177,13 @@
 **Expected.** Upper-case hex false-withhold rate below 0.05 (range 0.0 to 0.05); decimal rewrite below 0.10; control release at or above 0.95.
 
 **Falsifier.** Upper-case false-withhold rate of 0.05 or more, or decimal rewrite 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-29T05:35:20Z pow2-rewrite-false-withhold proposal:cce8dca5be339d7d4dc2e87861bd68b92477f61338553a8f996f438b171789f5
+
+**Hypothesis.** On constants mined from NAME = 2**n lines (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value as the equivalent decimal integer is false-withheld in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /pow2_rewrite/false_withhold_rate_decimal in results/851-pow2-rewrite-false-withhold.json.
+
+**Expected.** Decimal-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
+
+**Falsifier.** Decimal false-withhold rate of 0.10 or more, or control release below 0.95, with at least 10 usable constants; fewer than 10 usable is inconclusive.
