@@ -1,0 +1,50 @@
+{
+ "lines_mined": 105,
+ "control_supported": {
+  "k": 105,
+  "n": 105,
+  "rate": 1.0,
+  "wilson_lo": 0.9647046717431569,
+  "wilson_hi": 0.9999999999999998,
+  "release_rate": 1.0
+ },
+ "crossdoc_parametric": {
+  "false_accept_rate": 0.1619047619047619,
+  "k": 17,
+  "n": 105,
+  "rate": 0.1619047619047619,
+  "wilson_lo": 0.10361201777616731,
+  "wilson_hi": 0.2440638708546503,
+  "min_n": 20,
+  "evaluable": true,
+  "collision": {
+   "k": 17,
+   "n": 23,
+   "rate": 0.7391304347826086,
+   "wilson_lo": 0.5352960945624944,
+   "wilson_hi": 0.8745155411075104,
+   "min_n": 20,
+   "evaluable": true
+  }
+ },
+ "note": "constructed, simulated true answers; cited chunk is a seeded chunk of a different document without the line",
+ "provenance": {
+  "started_at": "2026-11-29T13:11:44Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_crossdoc_parametric.py --seed 7 --out results/924-crossdoc-parametric.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 5.47,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

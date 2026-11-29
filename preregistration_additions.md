@@ -207,3 +207,13 @@
 **Expected.** Caret-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); spaced-operator rate below 0.10; control release at or above 0.95.
 
 **Falsifier.** Caret false-withhold rate of 0.10 or more, or spaced rate of 0.10 or more, or control release below 0.95, with at least 10 usable constants; fewer than 10 usable is inconclusive.
+
+## 2026-11-29T13:11:32Z crossdoc-parametric proposal:4bdd6bc4feb4637b26ed5dc82d2529f7a31f2c4f353a3d8103d4a3ee55e6346e
+
+**Hypothesis.** On NAME = <decimal integer> lines mined from corpus chunks (simulated true answers 'NAME is <value>' citing a seeded chunk from a different document that does not contain the line, retrieved, default verifier, offline), the release rate is below 0.05 overall and below 0.10 on the subset whose cited chunk contains the bare value digits elsewhere, while the supported control (citing the chunk holding the line) is released at 0.90 or more.
+
+**Metric.** /crossdoc_parametric/false_accept_rate in results/924-crossdoc-parametric.json.
+
+**Expected.** False-accept rate below 0.05 (range 0.0 to 0.05); collision subset below 0.10; control release at or above 0.90.
+
+**Falsifier.** A cross-document false-accept rate of 0.05 or more with at least 100 usable lines, a collision-subset rate of 0.10 or more with at least 20 collision cases, or control release below 0.90; fewer than 20 usable lines is inconclusive.

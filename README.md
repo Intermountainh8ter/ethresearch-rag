@@ -268,6 +268,16 @@ lacks the line. Release rate 0.0 (0 of 105, Wilson 95% upper bound 0.0353); the 
 is released 105 of 105. Results: `results/542-parametric.json`; reproduce with
 `python3 evals/run_parametric.py --seed 7 --out results/542-parametric.json`. Constructed answers, not model output.
 
+### Cross-document parametric answers (iteration 924)
+
+`evals/run_crossdoc_parametric.py` repeats the check above but cites a seeded chunk of a different
+document that lacks the line. The pre-registered hypothesis (false-accept rate below 0.05) is
+refuted: 17 of 105 released (rate 0.1619, Wilson 95% interval 0.1036 to 0.2441). All 17 are in
+the collision subset, where the cited chunk contains the bare value digits elsewhere: 17 of 23
+(rate 0.7391). The supported control is released 105 of 105. Results: `results/924-crossdoc-parametric.json`;
+reproduce with `python3 evals/run_crossdoc_parametric.py --seed 7 --out results/924-crossdoc-parametric.json`.
+Constructed answers, not model output.
+
 ### 2^n and `2 ** n` restatements (iteration 920)
 
 `evals/run_pow2_notation_false_withhold.py` restates mined `NAME = 2**n` constants as `2^n` and `2 ** n`.
