@@ -237,3 +237,13 @@
 **Expected.** Dual-spelling false-withhold rate below 0.10 for both orders (range 0.0 to 0.10); control release at or above 0.95.
 
 **Falsifier.** A false-withhold rate of 0.10 or more for either order, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-29T13:40:28Z fraction-rewrite-false-withhold proposal:bcffe615479de504afd6f6955d76e95a10d2e7669fa9e55dd71eb8580e98a481
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 10> lines (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value with a '.0' fraction is false-withheld in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /fraction_rewrite/false_withhold_rate_dot_zero in results/929-fraction-rewrite-false-withhold.json.
+
+**Expected.** Dot-zero false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95. Scientific notation ('1e6' for round values) is reported as a secondary, unregistered-direction measurement.
+
+**Falsifier.** Dot-zero false-withhold rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.

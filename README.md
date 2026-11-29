@@ -294,3 +294,13 @@ order (rate 0.0, Wilson 95% upper bound 0.0989), and the control is released 35 
 `results/928-dual-spelling-false-withhold.json`; reproduce with
 `python3 evals/run_dual_spelling_false_withhold.py --seed 7 --out results/928-dual-spelling-false-withhold.json`.
 Constructed answers, not model output.
+
+### Trailing zero fraction and scientific notation (iteration 929)
+
+`evals/run_fraction_rewrite_false_withhold.py` restates each mined decimal constant (value of 10 or
+more) as `NAME is <value>.0`, citing the chunk that holds the line. The pre-registered hypothesis
+(false-withhold below 0.10) is refuted: 38 of 38 withheld (rate 1.0, Wilson 95% lower bound 0.908),
+while the control is released 38 of 38. The `1eN` spelling of round values is inconclusive: 0 of 2
+withheld (fewer than 30 usable). Results: `results/929-fraction-rewrite-false-withhold.json`; reproduce with
+`python3 evals/run_fraction_rewrite_false_withhold.py --seed 7 --out results/929-fraction-rewrite-false-withhold.json`.
+Constructed answers, not model output.
