@@ -217,3 +217,13 @@
 **Expected.** False-accept rate below 0.05 (range 0.0 to 0.05); collision subset below 0.10; control release at or above 0.90.
 
 **Falsifier.** A cross-document false-accept rate of 0.05 or more with at least 100 usable lines, a collision-subset rate of 0.10 or more with at least 20 collision cases, or control release below 0.90; fewer than 20 usable lines is inconclusive.
+
+## 2026-11-29T13:26:32Z dec-to-hex-rewrite proposal:70c352da2613ca3cedcd50d135165fa8c091751464ac20b1d4a5d3c1c1c7ed3c
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 16> lines (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value as lowercase 0x hex is false-withheld in fewer than 0.10 of cases and as zero-padded 0x hex (even number of digits, at least four) in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /dec_to_hex_rewrite/false_withhold_rate_hex in results/927-dec-to-hex-rewrite.json.
+
+**Expected.** Hex-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); zero-padded rate below 0.10; control release at or above 0.95.
+
+**Falsifier.** Hex false-withhold rate of 0.10 or more, or zero-padded rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
