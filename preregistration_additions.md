@@ -197,3 +197,13 @@
 **Expected.** Comma-separator false-withhold rate below 0.05 (range 0.0 to 0.05); underscore rate below 0.10; control release at or above 0.95.
 
 **Falsifier.** Comma false-withhold rate of 0.05 or more, or underscore rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-29T12:51:33Z pow2-notation-false-withhold proposal:03cfaa7edc8ef59549e597e5734b89fa49fe3336fca0167beb1b981c198d3639
+
+**Hypothesis.** On constants mined from NAME = 2**n lines (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value as 2^n (caret) is false-withheld in fewer than 0.10 of cases and restating it as '2 ** n' (spaced operator) in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /pow2_notation_rewrite/false_withhold_rate_caret in results/920-pow2-notation-false-withhold.json.
+
+**Expected.** Caret-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); spaced-operator rate below 0.10; control release at or above 0.95.
+
+**Falsifier.** Caret false-withhold rate of 0.10 or more, or spaced rate of 0.10 or more, or control release below 0.95, with at least 10 usable constants; fewer than 10 usable is inconclusive.

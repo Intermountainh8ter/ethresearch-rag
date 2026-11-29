@@ -267,3 +267,10 @@ to release the true answer `NAME is <value>` when it cites another chunk of the 
 lacks the line. Release rate 0.0 (0 of 105, Wilson 95% upper bound 0.0353); the supported control
 is released 105 of 105. Results: `results/542-parametric.json`; reproduce with
 `python3 evals/run_parametric.py --seed 7 --out results/542-parametric.json`. Constructed answers, not model output.
+
+### 2^n and `2 ** n` restatements (iteration 920)
+
+`evals/run_pow2_notation_false_withhold.py` restates mined `NAME = 2**n` constants as `2^n` and `2 ** n`.
+Only 2 usable constants were mined (control released 2 of 2), below the pre-registered minimum of 10,
+so the result is inconclusive: 0 of 2 false-withheld for each variant
+(`results/920-pow2-notation-false-withhold.json`).

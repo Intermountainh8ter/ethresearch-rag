@@ -1,0 +1,51 @@
+{
+ "lines_mined": 2,
+ "control_supported": {
+  "k": 2,
+  "n": 2,
+  "rate": 1.0,
+  "wilson_lo": 0.34237195288961925,
+  "wilson_hi": 1.0,
+  "release_rate": 1.0
+ },
+ "pow2_notation_rewrite": {
+  "false_withhold_rate_caret": 0.0,
+  "false_withhold_rate_spaced": 0.0,
+  "caret": {
+   "k": 0,
+   "n": 2,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.6576280471103807
+  },
+  "spaced": {
+   "k": 0,
+   "n": 2,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.6576280471103807
+  },
+  "min_n": 10,
+  "evaluable": false
+ },
+ "note": "constructed, simulated true answers; 2**n restated as 2^n and 2 ** n; default verifier",
+ "provenance": {
+  "started_at": "2026-11-29T12:51:37Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_pow2_notation_false_withhold.py --seed 7 --out results/920-pow2-notation-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.79,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
