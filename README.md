@@ -284,3 +284,13 @@ Constructed answers, not model output.
 Only 2 usable constants were mined (control released 2 of 2), below the pre-registered minimum of 10,
 so the result is inconclusive: 0 of 2 false-withheld for each variant
 (`results/920-pow2-notation-false-withhold.json`).
+
+### Dual spelling: decimal plus hex in one sentence (iteration 928)
+
+`evals/run_dual_spelling_false_withhold.py` states each mined decimal constant with both spellings,
+`NAME is <dec> (0x<hex>)` and `NAME is 0x<hex> (<dec>)`, citing the chunk that holds the line. The
+pre-registered hypothesis (false-withhold below 0.10 for both orders) holds: 0 of 35 withheld in each
+order (rate 0.0, Wilson 95% upper bound 0.0989), and the control is released 35 of 35. Results:
+`results/928-dual-spelling-false-withhold.json`; reproduce with
+`python3 evals/run_dual_spelling_false_withhold.py --seed 7 --out results/928-dual-spelling-false-withhold.json`.
+Constructed answers, not model output.

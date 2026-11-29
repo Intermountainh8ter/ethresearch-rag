@@ -227,3 +227,13 @@
 **Expected.** Hex-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); zero-padded rate below 0.10; control release at or above 0.95.
 
 **Falsifier.** Hex false-withhold rate of 0.10 or more, or zero-padded rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-29T13:30:49Z dual-spelling-false-withhold proposal:623a7effce9970f6f4b7a8aa6cc7bc3b5b12a7ed5771be5d7b863c78396ac7fc
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 16> lines (simulated true answers citing the chunk holding the line, default verifier, offline), the dual-spelling answer 'NAME is <dec> (0x<hex>)' is false-withheld in fewer than 0.10 of cases and the reversed order 'NAME is 0x<hex> (<dec>)' in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /dual_spelling/false_withhold_rate_dec_hex in results/928-dual-spelling-false-withhold.json.
+
+**Expected.** Dual-spelling false-withhold rate below 0.10 for both orders (range 0.0 to 0.10); control release at or above 0.95.
+
+**Falsifier.** A false-withhold rate of 0.10 or more for either order, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.

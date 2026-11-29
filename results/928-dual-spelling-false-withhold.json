@@ -1,0 +1,51 @@
+{
+ "lines_mined": 35,
+ "control_supported": {
+  "k": 35,
+  "n": 35,
+  "rate": 1.0,
+  "wilson_lo": 0.9010957324106112,
+  "wilson_hi": 1.0,
+  "release_rate": 1.0
+ },
+ "dual_spelling": {
+  "false_withhold_rate_dec_hex": 0.0,
+  "false_withhold_rate_hex_dec": 0.0,
+  "dec_hex": {
+   "k": 0,
+   "n": 35,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09890426758938868
+  },
+  "hex_dec": {
+   "k": 0,
+   "n": 35,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09890426758938868
+  },
+  "min_n": 30,
+  "evaluable": true
+ },
+ "note": "constructed, simulated true answers; decimal constant given with decimal and hex spellings in both orders; default verifier",
+ "provenance": {
+  "started_at": "2026-11-29T13:30:57Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_dual_spelling_false_withhold.py --seed 7 --out results/928-dual-spelling-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.86,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
