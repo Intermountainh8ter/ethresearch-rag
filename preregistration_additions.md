@@ -187,3 +187,13 @@
 **Expected.** Decimal-restatement false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
 
 **Falsifier.** Decimal false-withhold rate of 0.10 or more, or control release below 0.95, with at least 10 usable constants; fewer than 10 usable is inconclusive.
+
+## 2026-11-29T10:41:03Z sep-rewrite-false-withhold proposal:605137298b21bc4025ce5337458fcf227d596b463d2deedab9fcc6387518690e
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 1000> lines (simulated true answers 'NAME is <value>' citing the chunk holding the line, default verifier, offline), restating the value with comma thousands separators is false-withheld in fewer than 0.05 of cases and restating it with underscore separators in fewer than 0.10 of cases, while the exact-spelling control is released at 0.95 or more.
+
+**Metric.** /sep_rewrite/false_withhold_rate_comma in results/892-sep-rewrite-false-withhold.json.
+
+**Expected.** Comma-separator false-withhold rate below 0.05 (range 0.0 to 0.05); underscore rate below 0.10; control release at or above 0.95.
+
+**Falsifier.** Comma false-withhold rate of 0.05 or more, or underscore rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
