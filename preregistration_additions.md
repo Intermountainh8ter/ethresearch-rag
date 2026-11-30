@@ -327,3 +327,13 @@
 **Expected.** Withhold rate difference (last minus first) increases to at least 0.05 (range 0.05 to 0.5); released-wrong rates also reported.
 
 **Falsifier.** A difference below 0.05 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.
+
+## 2026-11-30T17:30:17Z distractor-withhold proposal:59a4c9138b8fdf738efd33a81eae3863051d8ab3b1362e7d24e4fc9ffd054298
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer from the unmodified context contains the reference value, the least-squares slope of withhold rate on distractor count (0, 2, 4, 8 seeded random non-gold-document chunks added after the retrieved gold chunks) is at least 0.005 per chunk, with at least 100 usable questions.
+
+**Metric.** /by_distractors/slope_withhold_per_chunk in results/1213-distractor-withhold.json.
+
+**Expected.** Slope increases to at least 0.005 withhold-rate per added distractor chunk (range 0.005 to 0.05); released-wrong rates also reported.
+
+**Falsifier.** A slope below 0.005 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.

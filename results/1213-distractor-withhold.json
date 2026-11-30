@@ -1,0 +1,94 @@
+{
+ "split": "train+test",
+ "min_relevance": 0.4,
+ "by_distractors": {
+  "counts": {
+   "0": {
+    "withhold_rate": 0.052083333333333336,
+    "withhold": {
+     "k": 15,
+     "n": 288,
+     "rate": 0.052083333333333336,
+     "wilson_lo": 0.03181368244310767,
+     "wilson_hi": 0.08414511164245109
+    },
+    "released_wrong": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.01316330502573999
+    }
+   },
+   "2": {
+    "withhold_rate": 0.06597222222222222,
+    "withhold": {
+     "k": 19,
+     "n": 288,
+     "rate": 0.06597222222222222,
+     "wilson_lo": 0.04263787208283576,
+     "wilson_hi": 0.10073305241867467
+    },
+    "released_wrong": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.01316330502573999
+    }
+   },
+   "4": {
+    "withhold_rate": 0.07291666666666667,
+    "withhold": {
+     "k": 21,
+     "n": 288,
+     "rate": 0.07291666666666667,
+     "wilson_lo": 0.048183230292887264,
+     "wilson_hi": 0.10889375941659901
+    },
+    "released_wrong": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.01316330502573999
+    }
+   },
+   "8": {
+    "withhold_rate": 0.07291666666666667,
+    "withhold": {
+     "k": 21,
+     "n": 288,
+     "rate": 0.07291666666666667,
+     "wilson_lo": 0.048183230292887264,
+     "wilson_hi": 0.10889375941659901
+    },
+    "released_wrong": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.01316330502573999
+    }
+   }
+  },
+  "slope_withhold_per_chunk": 0.002380952380952381,
+  "n_usable": 288,
+  "enough_usable": true
+ },
+ "provenance": {
+  "started_at": "2026-11-30T17:30:23Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_distractor_withhold.py --seed 7 --out results/1213-distractor-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 8.35,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
