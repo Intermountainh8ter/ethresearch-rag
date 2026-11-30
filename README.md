@@ -314,3 +314,10 @@ withheld for each word (rate 0.0, Wilson 95% upper bound 0.0918), and the contro
 Results: `results/1181-hedge-word-false-withhold.json`; reproduce with
 `python3 evals/run_hedge_word_false_withhold.py --seed 7 --out results/1181-hedge-word-false-withhold.json`.
 Constructed answers, not model output.
+
+### Withhold stability under template rewordings (iter 1203)
+
+`evals/run_paraphrase_withhold_stability.py` rewords 287 answerable, verbatim-answered questions
+with three seeded templates (top document unchanged). At min_relevance 0.1, 15 of 287 questions
+(0.0523, Wilson 0.0319 to 0.0844) change withhold decision; at 0.4, 100 of 287 (0.3484).
+Source: `results/1203-paraphrase-withhold-stability.json`.

@@ -1,0 +1,45 @@
+{
+ "split": "train+test",
+ "thresholds": [
+  0.1,
+  0.4
+ ],
+ "templates_per_question": 3,
+ "population": 288,
+ "population_top_doc_unchanged": 287,
+ "enough_usable": true,
+ "stability": {
+  "withhold_flip_rate": 0.05226480836236934,
+  "by_min_relevance": {
+   "0.1": {
+    "k": 15,
+    "n": 287,
+    "rate": 0.05226480836236934,
+    "wilson_lo": 0.03192542171683763,
+    "wilson_hi": 0.0844320732219882
+   },
+   "0.4": {
+    "k": 100,
+    "n": 287,
+    "rate": 0.34843205574912894,
+    "wilson_lo": 0.2956370542360084,
+    "wilson_hi": 0.40523104716351643
+   }
+  }
+ },
+ "provenance": {
+  "started_at": "2026-11-30T16:43:37Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_paraphrase_withhold_stability.py --seed 7 --out results/1203-paraphrase-withhold-stability.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 10.18,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

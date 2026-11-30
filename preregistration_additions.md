@@ -277,3 +277,13 @@
 **Expected.** Mean held-out minus calibration false-withhold rate between -0.05 and 0.05.
 
 **Falsifier.** A mean gap above 0.05, or a held-out false-withhold rate above 0.10 in either direction, with at least 30 usable questions per half; fewer than 30 per half is inconclusive.
+
+## 2026-11-30T16:43:35Z paraphrase-withhold-stability proposal:6b29c41fc45b639f03967f106d8eecb37f4d8fbe9e4a0ba7dddb356a851db515
+
+**Hypothesis.** At min_relevance 0.1, at least 5% of answerable, verbatim-answered EIP questions change withhold decision under at least one of three seeded template rewordings that keep the question's content words, while the top retrieved document is unchanged.
+
+**Metric.** /stability/withhold_flip_rate in results/1203-paraphrase-withhold-stability.json.
+
+**Expected.** Flip rate at min_relevance 0.1 at least 0.05 (range 0.05 to 0.4); 0.4 also reported.
+
+**Falsifier.** A flip rate below 0.05 (Wilson upper bound below 0.05) at min_relevance 0.1 with at least 30 usable questions; fewer than 30 is inconclusive.
