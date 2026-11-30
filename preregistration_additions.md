@@ -317,3 +317,13 @@
 **Expected.** Missing-context withhold rate at least 0.50 (range 0.5 to 1.0); supportive-condition rate equals the pooled 1206 rate; released-wrong rate also reported.
 
 **Falsifier.** A missing-context withhold rate below 0.50, or an ordering missing > truncated > supportive that fails, with at least 100 usable questions; fewer than 100 is inconclusive.
+
+## 2026-11-30T17:25:50Z gold-rank-withhold proposal:1fdd642d39e19ad9ff3f8e15ea3e31bc2e19ff48a19d8fbdc7455416e52b7979
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer from the unmodified context contains the reference value and whose retrieved context holds both gold-document and other chunks, the withhold rate with the gold document's chunks placed last is at least 0.05 higher than with them placed first, with at least 100 usable questions.
+
+**Metric.** /by_rank/rate_difference_last_minus_first in results/1212-gold-rank-withhold.json.
+
+**Expected.** Withhold rate difference (last minus first) increases to at least 0.05 (range 0.05 to 0.5); released-wrong rates also reported.
+
+**Falsifier.** A difference below 0.05 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.

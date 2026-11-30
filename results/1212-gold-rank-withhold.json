@@ -1,0 +1,58 @@
+{
+ "split": "train+test",
+ "min_relevance": 0.4,
+ "by_rank": {
+  "first": {
+   "withhold_rate": 0.03896103896103896,
+   "withhold": {
+    "k": 3,
+    "n": 77,
+    "rate": 0.03896103896103896,
+    "wilson_lo": 0.013337708283515264,
+    "wilson_hi": 0.10840159425379228
+   },
+   "released_wrong": {
+    "k": 0,
+    "n": 77,
+    "rate": 0.0,
+    "wilson_lo": 3.469446951953614e-18,
+    "wilson_hi": 0.047520088667220836
+   }
+  },
+  "last": {
+   "withhold_rate": 0.03896103896103896,
+   "withhold": {
+    "k": 3,
+    "n": 77,
+    "rate": 0.03896103896103896,
+    "wilson_lo": 0.013337708283515264,
+    "wilson_hi": 0.10840159425379228
+   },
+   "released_wrong": {
+    "k": 0,
+    "n": 77,
+    "rate": 0.0,
+    "wilson_lo": 3.469446951953614e-18,
+    "wilson_hi": 0.047520088667220836
+   }
+  },
+  "rate_difference_last_minus_first": 0.0,
+  "n_usable": 77,
+  "enough_usable": false
+ },
+ "provenance": {
+  "started_at": "2026-11-30T17:26:03Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_gold_rank_withhold.py --out results/1212-gold-rank-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 6.71,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
