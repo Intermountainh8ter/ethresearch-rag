@@ -257,3 +257,13 @@
 **Expected.** Approximately-word false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
 
 **Falsifier.** An approximately-word or exactly-word false-withhold rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-30T15:02:55Z eip-mention-false-withhold proposal:4d5f669350085cbb03ae7259f64e7582db6d64df829a03241a60a5ece9ff9d84
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 10> lines (simulated true answers citing the chunk holding the line, default verifier, offline), the answer 'In EIP-<N>, NAME is <value>' with N the number of the owning document is false-withheld in fewer than 0.10 of cases, while the exact-spelling control 'NAME is <value>' is released at 0.95 or more.
+
+**Metric.** /eip_mention_rewrite/false_withhold_rate_in_eip in results/1189-eip-mention-false-withhold.json.
+
+**Expected.** In-EIP-mention false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
+
+**Falsifier.** A false-withhold rate of 0.10 or more for the EIP-mention answer, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.

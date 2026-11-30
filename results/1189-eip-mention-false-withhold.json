@@ -1,0 +1,44 @@
+{
+ "lines_mined": 38,
+ "control_supported": {
+  "k": 38,
+  "n": 38,
+  "rate": 1.0,
+  "wilson_lo": 0.90818706741616,
+  "wilson_hi": 0.9999999999999999,
+  "release_rate": 1.0
+ },
+ "eip_mention_rewrite": {
+  "false_withhold_rate_in_eip": 0.0,
+  "in_eip": {
+   "k": 0,
+   "n": 37,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09406095745514377
+  },
+  "skipped_no_doc_number": 1,
+  "min_n": 30,
+  "evaluable": true
+ },
+ "note": "constructed, simulated true answers; decimal constant stated with its EIP number; default verifier",
+ "provenance": {
+  "started_at": "2026-11-30T15:03:09Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_eip_mention_false_withhold.py --seed 7 --out results/1189-eip-mention-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.89,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
