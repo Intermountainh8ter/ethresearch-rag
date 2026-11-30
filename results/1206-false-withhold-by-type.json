@@ -1,0 +1,92 @@
+{
+ "split": "train+test",
+ "thresholds": [
+  0.4,
+  0.1
+ ],
+ "by_type": {
+  "min_relevance": 0.4,
+  "per_type": {
+   "constant": {
+    "k": 11,
+    "n": 234,
+    "rate": 0.04700854700854701,
+    "wilson_lo": 0.026448361639136487,
+    "wilson_hi": 0.08220210152626435
+   },
+   "concept": {
+    "k": 4,
+    "n": 41,
+    "rate": 0.0975609756097561,
+    "wilson_lo": 0.0385964597529614,
+    "wilson_hi": 0.22547975519030555
+   },
+   "multihop": {
+    "k": 0,
+    "n": 13,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.22810184305529166
+   },
+   "nonconstant": {
+    "k": 4,
+    "n": 54,
+    "rate": 0.07407407407407407,
+    "wilson_lo": 0.029181055323684174,
+    "wilson_hi": 0.17554357193420633
+   }
+  },
+  "rate_difference_nonconstant_minus_constant": 0.027065527065527062,
+  "enough_nonconstant": true
+ },
+ "by_type_at_0_1": {
+  "min_relevance": 0.1,
+  "per_type": {
+   "constant": {
+    "k": 1,
+    "n": 234,
+    "rate": 0.004273504273504274,
+    "wilson_lo": 0.0007547577629937775,
+    "wilson_hi": 0.023806126455746764
+   },
+   "concept": {
+    "k": 0,
+    "n": 41,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.08567044886890744
+   },
+   "multihop": {
+    "k": 0,
+    "n": 13,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.22810184305529166
+   },
+   "nonconstant": {
+    "k": 0,
+    "n": 54,
+    "rate": 0.0,
+    "wilson_lo": 6.938893903907228e-18,
+    "wilson_hi": 0.06641586678100189
+   }
+  },
+  "rate_difference_nonconstant_minus_constant": -0.004273504273504274,
+  "enough_nonconstant": true
+ },
+ "provenance": {
+  "started_at": "2026-11-30T17:00:09Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_false_withhold_by_type.py --seed 7 --out results/1206-false-withhold-by-type.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 6.99,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

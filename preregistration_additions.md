@@ -297,3 +297,13 @@
 **Expected.** Relevance share of false withholds at 0.4 at least 0.80 (range 0.8 to 1.0); 0.1 also reported.
 
 **Falsifier.** A relevance share below 0.80 with at least 10 false withholds at min_relevance 0.4; fewer than 10 false withholds is inconclusive.
+
+## 2026-11-30T17:00:04Z false-withhold-by-type proposal:162db05e8a59e696a64045a5944bc04330d2559d895d8304e5d83d47ef354b29
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer contains the reference value, the false-withhold rate of non-constant questions (concept and multihop pooled) exceeds that of constant questions by at least 0.05, with at least 30 usable non-constant questions.
+
+**Metric.** /by_type/rate_difference_nonconstant_minus_constant in results/1206-false-withhold-by-type.json.
+
+**Expected.** Difference (non-constant minus constant) at least 0.05 (range 0.05 to 0.5); per-type rates and min_relevance 0.1 also reported.
+
+**Falsifier.** A difference below 0.05 (or negative) with at least 30 usable non-constant questions; fewer than 30 is inconclusive.
