@@ -304,3 +304,13 @@ while the control is released 38 of 38. The `1eN` spelling of round values is in
 withheld (fewer than 30 usable). Results: `results/929-fraction-rewrite-false-withhold.json`; reproduce with
 `python3 evals/run_fraction_rewrite_false_withhold.py --seed 7 --out results/929-fraction-rewrite-false-withhold.json`.
 Constructed answers, not model output.
+
+### Hedge and emphasis words (iteration 1181)
+
+`evals/run_hedge_word_false_withhold.py` restates each mined decimal constant (value of 10 or more) as
+`NAME is exactly <value>`, `NAME is approximately <value>` and `NAME is about <value>`, citing the chunk
+that holds the line. The pre-registered hypothesis (false-withhold below 0.10) is supported: 0 of 38
+withheld for each word (rate 0.0, Wilson 95% upper bound 0.0918), and the control is released 38 of 38.
+Results: `results/1181-hedge-word-false-withhold.json`; reproduce with
+`python3 evals/run_hedge_word_false_withhold.py --seed 7 --out results/1181-hedge-word-false-withhold.json`.
+Constructed answers, not model output.

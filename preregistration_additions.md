@@ -247,3 +247,13 @@
 **Expected.** Dot-zero false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95. Scientific notation ('1e6' for round values) is reported as a secondary, unregistered-direction measurement.
 
 **Falsifier.** Dot-zero false-withhold rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-30T14:26:53Z hedge-word-false-withhold proposal:7ded9cb21f93ddcd3ee18c93694dec58fe75dfef4670635eaa6cd6ebbddbb493
+
+**Hypothesis.** On constants mined from NAME = <decimal integer >= 10> lines (simulated true answers citing the chunk holding the line, default verifier, offline), the answer 'NAME is exactly <value>' is false-withheld in fewer than 0.10 of cases and 'NAME is approximately <value>' in fewer than 0.10 of cases, while the exact-spelling control 'NAME is <value>' is released at 0.95 or more.
+
+**Metric.** /hedge_word_rewrite/false_withhold_rate_approximately in results/1181-hedge-word-false-withhold.json.
+
+**Expected.** Approximately-word false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
+
+**Falsifier.** An approximately-word or exactly-word false-withhold rate of 0.10 or more, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
