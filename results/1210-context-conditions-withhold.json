@@ -1,0 +1,75 @@
+{
+ "split": "train+test",
+ "min_relevance": 0.4,
+ "conditions": {
+  "supportive": {
+   "withhold_rate": 0.052083333333333336,
+   "withhold": {
+    "k": 15,
+    "n": 288,
+    "rate": 0.052083333333333336,
+    "wilson_lo": 0.03181368244310767,
+    "wilson_hi": 0.08414511164245109
+   },
+   "released_wrong": {
+    "k": 0,
+    "n": 288,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.01316330502573999
+   }
+  },
+  "truncated": {
+   "withhold_rate": 0.4201388888888889,
+   "withhold": {
+    "k": 121,
+    "n": 288,
+    "rate": 0.4201388888888889,
+    "wilson_lo": 0.3645511061209594,
+    "wilson_hi": 0.47782914398731857
+   },
+   "released_wrong": {
+    "k": 47,
+    "n": 288,
+    "rate": 0.16319444444444445,
+    "wilson_lo": 0.12499854868348798,
+    "wilson_hi": 0.21025728872968413
+   }
+  },
+  "missing": {
+   "withhold_rate": 0.9166666666666666,
+   "withhold": {
+    "k": 264,
+    "n": 288,
+    "rate": 0.9166666666666666,
+    "wilson_lo": 0.8790010256515163,
+    "wilson_hi": 0.9433628868270337
+   },
+   "released_wrong": {
+    "k": 19,
+    "n": 288,
+    "rate": 0.06597222222222222,
+    "wilson_lo": 0.04263787208283576,
+    "wilson_hi": 0.10073305241867467
+   }
+  },
+  "n_usable": 288,
+  "ordering_missing_gt_truncated_gt_supportive": true,
+  "enough_usable": true
+ },
+ "provenance": {
+  "started_at": "2026-11-30T17:18:43Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_context_conditions_withhold.py --seed 7 --out results/1210-context-conditions-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 7.16,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

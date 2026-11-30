@@ -307,3 +307,13 @@
 **Expected.** Difference (non-constant minus constant) at least 0.05 (range 0.05 to 0.5); per-type rates and min_relevance 0.1 also reported.
 
 **Falsifier.** A difference below 0.05 (or negative) with at least 30 usable non-constant questions; fewer than 30 is inconclusive.
+
+## 2026-11-30T17:18:30Z context-conditions-withhold proposal:8fade92c66caf56f1ce66e526a29288d4addee0184c92ed230ef7c122137a345
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer from full context contains the reference value, the withhold rate with the gold document removed from the retrieved context is at least 0.50, and exceeds the truncated-context rate, which exceeds the supportive-context rate, with at least 100 usable questions.
+
+**Metric.** /conditions/missing/withhold_rate in results/1210-context-conditions-withhold.json.
+
+**Expected.** Missing-context withhold rate at least 0.50 (range 0.5 to 1.0); supportive-condition rate equals the pooled 1206 rate; released-wrong rate also reported.
+
+**Falsifier.** A missing-context withhold rate below 0.50, or an ordering missing > truncated > supportive that fails, with at least 100 usable questions; fewer than 100 is inconclusive.

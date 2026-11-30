@@ -321,3 +321,5 @@ Constructed answers, not model output.
 with three seeded templates (top document unchanged). At min_relevance 0.1, 15 of 287 questions
 (0.0523, Wilson 0.0319 to 0.0844) change withhold decision; at 0.4, 100 of 287 (0.3484).
 Source: `results/1203-paraphrase-withhold-stability.json`.
+
+**Context conditions (iter 1210).** On 288 answerable questions at min_relevance 0.4, the withhold rate is 0.052 with supportive context, 0.420 with each chunk cut to its first half, and 0.917 with the gold document removed (`results/1210-context-conditions-withhold.json`). Released-wrong counts: 0, 47 and 19 of 288.
