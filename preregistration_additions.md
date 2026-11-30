@@ -287,3 +287,13 @@
 **Expected.** Flip rate at min_relevance 0.1 at least 0.05 (range 0.05 to 0.4); 0.4 also reported.
 
 **Falsifier.** A flip rate below 0.05 (Wilson upper bound below 0.05) at min_relevance 0.1 with at least 30 usable questions; fewer than 30 is inconclusive.
+
+## 2026-11-30T16:55:28Z false-withhold-by-cause proposal:38522d5d2a3789fa51d1becb5fbe78ce0c4431d0215288d135cb7dfa0eb0dcdd
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer contains the reference value, at least 80% of the false withholds are caused by the answer-relevance check (cause = first verifier issue) rather than by unsupported-claim, citation or uncited issues, with at least 10 false withholds.
+
+**Metric.** /false_withhold/by_cause/relevance/share in results/1205-false-withhold-by-cause.json.
+
+**Expected.** Relevance share of false withholds at 0.4 at least 0.80 (range 0.8 to 1.0); 0.1 also reported.
+
+**Falsifier.** A relevance share below 0.80 with at least 10 false withholds at min_relevance 0.4; fewer than 10 false withholds is inconclusive.
