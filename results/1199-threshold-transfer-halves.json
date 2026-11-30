@@ -1,0 +1,98 @@
+{
+ "split": "train+test",
+ "grid": [
+  0.1,
+  0.25,
+  0.4,
+  0.55,
+  0.7,
+  0.9
+ ],
+ "calibration_max_rate": 0.05,
+ "halves_population": [
+  152,
+  136
+ ],
+ "enough_usable_per_half": true,
+ "transfer": {
+  "directions": [
+   {
+    "calibration_half": 0,
+    "heldout_half": 1,
+    "n_calibration": 152,
+    "n_heldout": 136,
+    "chosen_threshold": 0.4,
+    "calibration_rate_by_threshold": {
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.4": 0.046052631578947366,
+     "0.55": 0.14473684210526316,
+     "0.7": 0.39473684210526316,
+     "0.9": 0.631578947368421
+    },
+    "calibration": {
+     "k": 7,
+     "n": 152,
+     "rate": 0.046052631578947366,
+     "wilson_lo": 0.022484048976409134,
+     "wilson_hi": 0.09200142858542287
+    },
+    "heldout": {
+     "k": 8,
+     "n": 136,
+     "rate": 0.058823529411764705,
+     "wilson_lo": 0.03010472430974894,
+     "wilson_hi": 0.11178152413134437
+    },
+    "gap": 0.01277089783281734
+   },
+   {
+    "calibration_half": 1,
+    "heldout_half": 0,
+    "n_calibration": 136,
+    "n_heldout": 152,
+    "chosen_threshold": 0.25,
+    "calibration_rate_by_threshold": {
+     "0.1": 0.007352941176470588,
+     "0.25": 0.014705882352941176,
+     "0.4": 0.058823529411764705,
+     "0.55": 0.16176470588235295,
+     "0.7": 0.3897058823529412,
+     "0.9": 0.6029411764705882
+    },
+    "calibration": {
+     "k": 2,
+     "n": 136,
+     "rate": 0.014705882352941176,
+     "wilson_lo": 0.004042106772879195,
+     "wilson_hi": 0.05203276651232348
+    },
+    "heldout": {
+     "k": 0,
+     "n": 152,
+     "rate": 0.0,
+     "wilson_lo": 0.0,
+     "wilson_hi": 0.024650670937670042
+    },
+    "gap": -0.014705882352941176
+   }
+  ],
+  "false_withhold_gap_between_halves": -0.0009674922600619185,
+  "max_heldout_rate": 0.058823529411764705
+ },
+ "provenance": {
+  "started_at": "2026-11-30T16:24:50Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_threshold_transfer_halves.py --seed 7 --out results/1199-threshold-transfer-halves.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 7.56,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

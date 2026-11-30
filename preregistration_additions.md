@@ -267,3 +267,13 @@
 **Expected.** In-EIP-mention false-withhold rate below 0.10 (range 0.0 to 0.10); control release at or above 0.95.
 
 **Falsifier.** A false-withhold rate of 0.10 or more for the EIP-mention answer, or control release below 0.95, with at least 30 usable constants; fewer than 30 usable is inconclusive.
+
+## 2026-11-30T16:24:46Z threshold-transfer-halves proposal:44ff45e1f9207c5283026e37a77efe87fd8caa153f81da75f1c99ddc404a43b5
+
+**Hypothesis.** On answerable EIP questions (train and test pooled) split into two document-disjoint halves by sha256 parity of the owning document of the top retrieved chunk, the largest min_relevance in the grid {0.1,0.25,0.4,0.55,0.7,0.9} with false-withhold rate at most 0.05 on one half yields a false-withhold rate on the other half that exceeds the calibration-half rate by no more than 0.05 (mean over both directions).
+
+**Metric.** /transfer/false_withhold_gap_between_halves in results/1199-threshold-transfer-halves.json.
+
+**Expected.** Mean held-out minus calibration false-withhold rate between -0.05 and 0.05.
+
+**Falsifier.** A mean gap above 0.05, or a held-out false-withhold rate above 0.10 in either direction, with at least 30 usable questions per half; fewer than 30 per half is inconclusive.
