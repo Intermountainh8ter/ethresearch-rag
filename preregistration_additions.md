@@ -337,3 +337,13 @@
 **Expected.** Slope increases to at least 0.005 withhold-rate per added distractor chunk (range 0.005 to 0.05); released-wrong rates also reported.
 
 **Falsifier.** A slope below 0.005 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.
+
+## 2026-11-30T17:42:07Z misleading-withhold proposal:3a55890772c6becb648c56351e5a4be75bfdb346a539aa7a5fb28c02400c3c14
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer from the unmodified context contains the reference value and whose context holds gold chunks, replacing each gold-document chunk with the non-gold-document corpus chunk of highest content-word Jaccard overlap with it still lets the verifier release a wrong extractive answer for at least 5% of the usable questions, against a supportive-condition released-wrong rate near 0.
+
+**Metric.** /conditions/misleading/released_wrong_rate in results/1216-misleading-withhold.json.
+
+**Expected.** Released-wrong rate under misleading context at least 0.05 (range 0.05 to 1.0) and above the supportive condition; withhold rates also reported.
+
+**Falsifier.** Released-wrong rate under misleading context below 0.02 (Wilson upper bound below 0.05) with at least 100 usable questions; fewer than 100 is inconclusive.

@@ -1,0 +1,60 @@
+{
+ "split": "train+test",
+ "min_relevance": 0.4,
+ "seed": 7,
+ "conditions": {
+  "supportive": {
+   "withhold_rate": 0.052083333333333336,
+   "released_wrong_rate": 0.0,
+   "withhold": {
+    "k": 15,
+    "n": 288,
+    "rate": 0.052083333333333336,
+    "wilson_lo": 0.03181368244310767,
+    "wilson_hi": 0.08414511164245109
+   },
+   "released_wrong": {
+    "k": 0,
+    "n": 288,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.01316330502573999
+   }
+  },
+  "misleading": {
+   "withhold_rate": 0.6979166666666666,
+   "released_wrong_rate": 0.21180555555555555,
+   "withhold": {
+    "k": 201,
+    "n": 288,
+    "rate": 0.6979166666666666,
+    "wilson_lo": 0.6425668218490495,
+    "wilson_hi": 0.7480560365782618
+   },
+   "released_wrong": {
+    "k": 61,
+    "n": 288,
+    "rate": 0.21180555555555555,
+    "wilson_lo": 0.1685680334873284,
+    "wilson_hi": 0.26263026038167453
+   }
+  }
+ },
+ "n_usable": 288,
+ "enough_usable": true,
+ "provenance": {
+  "started_at": "2026-11-30T17:44:21Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_misleading_withhold.py --seed 7 --out results/1216-misleading-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 120.39,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
