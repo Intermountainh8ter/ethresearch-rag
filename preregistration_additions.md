@@ -387,3 +387,13 @@
 **Expected.** False-withhold rate for the true-word rewrite increases to at least 0.80 (range 0.8 to 1.0) against a digit control release rate near 1.0. A wrong-word (n+1) control is also reported.
 
 **Falsifier.** A true-word false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is marked evaluable=false and inconclusive.
+
+## 2026-12-05T09:33:09Z markdown-format-false-withhold proposal:ec57b84feb4f40f4df410140a52a94691ebc01177757c189fbeed85f8b3ec6ff
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, restating the true value wrapped in markdown backticks or bold asterisks, or followed by a sentence-final period, keeps the default verifier's false-withhold rate at or below 5% for each of the three formats on at least 30 usable constants, because the verifier tokenises numbers and names after stripping punctuation.
+
+**Metric.** /markdown_format/max_false_withhold_rate in results/1830-markdown-format-false-withhold.json.
+
+**Expected.** Maximum false-withhold rate across the three formats stays at or below 0.05 (range 0.0 to 0.05).
+
+**Falsifier.** A maximum false-withhold rate across the formats above 0.05 (Wilson lower bound above 0.05) with at least 30 usable constants; fewer than 30 is marked evaluable=false and inconclusive.

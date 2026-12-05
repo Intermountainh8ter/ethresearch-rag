@@ -1,0 +1,57 @@
+{
+ "lines_mined": 38,
+ "control_supported": {
+  "k": 38,
+  "n": 38,
+  "rate": 1.0,
+  "wilson_lo": 0.90818706741616,
+  "wilson_hi": 0.9999999999999999,
+  "release_rate": 1.0
+ },
+ "markdown_format": {
+  "backtick": {
+   "k": 0,
+   "n": 38,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09181293258383999
+  },
+  "bold": {
+   "k": 0,
+   "n": 38,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09181293258383999
+  },
+  "trailing_period": {
+   "k": 38,
+   "n": 38,
+   "rate": 1.0,
+   "wilson_lo": 0.90818706741616,
+   "wilson_hi": 0.9999999999999999
+  },
+  "max_false_withhold_rate": 1.0,
+  "min_n": 30,
+  "evaluable": true
+ },
+ "note": "constructed, simulated true answers; decimal constant in backticks, bold or with a trailing period; default verifier",
+ "provenance": {
+  "started_at": "2026-12-05T09:33:17Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_markdown_format_false_withhold.py --seed 7 --out results/1830-markdown-format-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.89,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
