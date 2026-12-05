@@ -1,0 +1,57 @@
+{
+ "lines_mined": 38,
+ "control_supported": {
+  "k": 38,
+  "n": 38,
+  "rate": 1.0,
+  "wilson_lo": 0.90818706741616,
+  "wilson_hi": 0.9999999999999999,
+  "release_rate": 1.0
+ },
+ "abbreviation_split": {
+  "sec_specification": {
+   "k": 38,
+   "n": 38,
+   "rate": 1.0,
+   "wilson_lo": 0.90818706741616,
+   "wilson_hi": 0.9999999999999999
+  },
+  "fig_two": {
+   "k": 38,
+   "n": 38,
+   "rate": 1.0,
+   "wilson_lo": 0.90818706741616,
+   "wilson_hi": 0.9999999999999999
+  },
+  "lowercase_control": {
+   "k": 0,
+   "n": 38,
+   "rate": 0.0,
+   "wilson_lo": 0.0,
+   "wilson_hi": 0.09181293258383999
+  },
+  "min_false_withhold_rate_capitalised": 1.0,
+  "min_n": 30,
+  "evaluable": true
+ },
+ "note": "constructed, simulated true answers; true answer prefixed with an abbreviation, period and capitalised or lowercase word; default verifier",
+ "provenance": {
+  "started_at": "2026-12-05T12:10:59Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_abbreviation_split_false_withhold.py --seed 7 --out results/1858-abbreviation-split-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.97,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}

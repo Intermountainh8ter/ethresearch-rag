@@ -397,3 +397,13 @@
 **Expected.** Maximum false-withhold rate across the three formats stays at or below 0.05 (range 0.0 to 0.05).
 
 **Falsifier.** A maximum false-withhold rate across the formats above 0.05 (Wilson lower bound above 0.05) with at least 30 usable constants; fewer than 30 is marked evaluable=false and inconclusive.
+
+## 2026-12-05T12:10:49Z abbreviation-split-false-withhold proposal:e21aeba12d2bf582e0d558d448aa71245ceebb658df924cad1cd82578b1c2166
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, prefixing the true answer with 'Per Sec. Specification,' or 'Per Fig. Two,' (abbreviation, period, capitalised word) makes the default verifier withhold at least 90% of at least 30 usable constants because the sentence splitter breaks after the period and leaves an uncited fragment, while the same prefix with a lowercase word after the period is released for at least 95%.
+
+**Metric.** /abbreviation_split/min_false_withhold_rate_capitalised in results/1858-abbreviation-split-false-withhold.json.
+
+**Expected.** Minimum false-withhold rate across the capitalised-abbreviation variants increases to at least 0.90 (range 0.9 to 1.0) against a lowercase-follow control false-withhold rate at most 0.05.
+
+**Falsifier.** A minimum capitalised-variant false-withhold rate below 0.50 (Wilson upper bound below 0.90) with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
