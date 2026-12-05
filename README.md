@@ -323,3 +323,13 @@ with three seeded templates (top document unchanged). At min_relevance 0.1, 15 o
 Source: `results/1203-paraphrase-withhold-stability.json`.
 
 **Context conditions (iter 1210).** On 288 answerable questions at min_relevance 0.4, the withhold rate is 0.052 with supportive context, 0.420 with each chunk cut to its first half, and 0.917 with the gold document removed (`results/1210-context-conditions-withhold.json`). Released-wrong counts: 0, 47 and 19 of 288.
+
+### List-marker prefixes (iteration 1871)
+
+`evals/run_list_marker_false_withhold.py` prefixes each true, released `NAME is <n>` answer (value of 10
+or more) with a numbered marker (`1.`, `1)`) or a bullet marker (`-`, `*`). The pre-registered hypothesis
+(minimum numbered false-withhold at least 0.90) is refuted: `1.` withholds 26 of 38 (rate 0.684) and `1)`
+withholds 18 of 38 (rate 0.474, Wilson 95% interval 0.325 to 0.627); both bullets withhold 0 of 38
+(Wilson upper bound 0.092). The falsifier (below 0.50 with at least 30 usable constants) is met. Results:
+`results/1871-list-marker-false-withhold.json`; reproduce with
+`python3 evals/run_list_marker_false_withhold.py --seed 7 --out results/1871-list-marker-false-withhold.json`.

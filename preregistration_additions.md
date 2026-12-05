@@ -407,3 +407,13 @@
 **Expected.** Minimum false-withhold rate across the capitalised-abbreviation variants increases to at least 0.90 (range 0.9 to 1.0) against a lowercase-follow control false-withhold rate at most 0.05.
 
 **Falsifier.** A minimum capitalised-variant false-withhold rate below 0.50 (Wilson upper bound below 0.90) with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
+
+## 2026-12-05T13:27:32Z list-marker-false-withhold proposal:e2c66f0878b022b65dcbcaf2ff02513f39b344a079e9151256ecb8f579ac29d7
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, prefixing the true answer with an ordered-list marker '1.' or '1)' makes the default verifier withhold at least 90% of at least 30 usable constants (the marker digit is an unsupported number or the period splits the sentence), while the bullet markers '-' and '*' are withheld at most 5%.
+
+**Metric.** /list_marker/min_false_withhold_rate_numbered in results/1871-list-marker-false-withhold.json.
+
+**Expected.** Minimum false-withhold rate across the numbered markers increases to at least 0.90 (range 0.9 to 1.0) against a bullet-marker control false-withhold rate at most 0.05.
+
+**Falsifier.** A minimum numbered-marker false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.

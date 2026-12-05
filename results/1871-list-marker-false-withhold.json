@@ -1,0 +1,69 @@
+{
+ "lines_mined": 38,
+ "control_supported": {
+  "k": 38,
+  "n": 38,
+  "rate": 1.0,
+  "wilson_lo": 0.90818706741616,
+  "wilson_hi": 0.9999999999999999,
+  "release_rate": 1.0
+ },
+ "list_marker": {
+  "numbered": {
+   "dot": {
+    "k": 26,
+    "n": 38,
+    "rate": 0.6842105263157895,
+    "wilson_lo": 0.5254394356005149,
+    "wilson_hi": 0.8091557997633335
+   },
+   "paren": {
+    "k": 18,
+    "n": 38,
+    "rate": 0.47368421052631576,
+    "wilson_lo": 0.3247877880894159,
+    "wilson_hi": 0.6274128925728913
+   }
+  },
+  "bullet": {
+   "dash": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.09181293258383999
+   },
+   "star": {
+    "k": 0,
+    "n": 38,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.09181293258383999
+   }
+  },
+  "min_false_withhold_rate_numbered": 0.47368421052631576,
+  "max_false_withhold_rate_bullet": 0.0,
+  "min_n": 30,
+  "evaluable": true
+ },
+ "note": "constructed, simulated true answers; true answer prefixed with a numbered or bullet list marker; default verifier",
+ "provenance": {
+  "started_at": "2026-12-05T13:27:33Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_list_marker_false_withhold.py --seed 7 --out results/1871-list-marker-false-withhold.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.95,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
