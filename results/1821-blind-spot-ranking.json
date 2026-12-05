@@ -1,0 +1,141 @@
+{
+ "ranking": {
+  "n_blind_spots": 9,
+  "n_wilson_lo_at_least_0_5": 6,
+  "names_wilson_lo_at_least_0_5": [
+   "planted_agrees_with_memory",
+   "quote_reordered",
+   "meaning_reversal",
+   "stale_version",
+   "unit_swap",
+   "quote_ellipsis_join"
+  ],
+  "first_by_rate": "planted_agrees_with_memory",
+  "rows": [
+   {
+    "name": "planted_agrees_with_memory",
+    "source": "results/101-planted-passage-blind-spot.json#/wrong_accept_wilson/planted_agrees_with_memory",
+    "k": 24,
+    "n": 24,
+    "rate": 1.0,
+    "wilson_lo": 0.8620194241710247,
+    "wilson_hi": 1.0,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 1
+   },
+   {
+    "name": "quote_reordered",
+    "source": "results/165-quote-shape-blind-spot.json#/quote_shape/wilson/reordered",
+    "k": 288,
+    "n": 296,
+    "rate": 0.972972972972973,
+    "wilson_lo": 0.9475835542767668,
+    "wilson_hi": 0.9862428393924241,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 2
+   },
+   {
+    "name": "meaning_reversal",
+    "source": "results/1819-meaning-reversal.json#/meaning_reversal",
+    "k": 63,
+    "n": 66,
+    "rate": 0.9545454545454546,
+    "wilson_lo": 0.8746648398478928,
+    "wilson_hi": 0.9844220081051896,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 3
+   },
+   {
+    "name": "stale_version",
+    "source": "results/163-stale-version-blind-spot.json#/stale_version/wilson",
+    "k": 293,
+    "n": 316,
+    "rate": 0.9272151898734177,
+    "wilson_lo": 0.8931544540892213,
+    "wilson_hi": 0.9510134090030093,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 4
+   },
+   {
+    "name": "unit_swap",
+    "source": "results/422-unit-swap.json#/unit_swap",
+    "k": 14,
+    "n": 16,
+    "rate": 0.875,
+    "wilson_lo": 0.6397666856325173,
+    "wilson_hi": 0.9650232506629428,
+    "min_n": 20,
+    "evaluable": false,
+    "rank": 5
+   },
+   {
+    "name": "quote_ellipsis_join",
+    "source": "results/165-quote-shape-blind-spot.json#/quote_shape/wilson/ellipsis_join",
+    "k": 244,
+    "n": 296,
+    "rate": 0.8243243243243243,
+    "wilson_lo": 0.7768951071808483,
+    "wilson_hi": 0.8634429913351682,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 6
+   },
+   {
+    "name": "numeric_substitution",
+    "source": "results/110-numeric-substitution.json#/numeric_substitution/wilson",
+    "k": 4,
+    "n": 28,
+    "rate": 0.14285714285714285,
+    "wilson_lo": 0.056989129307017855,
+    "wilson_hi": 0.31490173044877334,
+    "min_n": 20,
+    "evaluable": true,
+    "rank": 7
+   },
+   {
+    "name": "adjacent_constant",
+    "source": "results/424-adjacent-constant.json#/adjacent_constant",
+    "k": 1,
+    "n": 11,
+    "rate": 0.09090909090909091,
+    "wilson_lo": 0.01623175226282597,
+    "wilson_hi": 0.3773646254862038,
+    "min_n": 20,
+    "evaluable": false,
+    "rank": 8
+   },
+   {
+    "name": "negation",
+    "source": "results/425-negation.json#/negation",
+    "k": 0,
+    "n": 16,
+    "rate": 0.0,
+    "wilson_lo": 0.0,
+    "wilson_hi": 0.19361341827271994,
+    "min_n": 20,
+    "evaluable": false,
+    "rank": 9
+   }
+  ]
+ },
+ "note": "reads stored constructed-answer results; no new data, no model",
+ "provenance": {
+  "started_at": "2026-12-05T08:49:50Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_blind_spot_ranking.py --seed 7 --out results/1821-blind-spot-ranking.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 0.0,
+  "data_sources": [
+   {
+    "url": "projects/ai/ethrag/results (own stored results)",
+    "license": "MIT"
+   }
+  ]
+ }
+}

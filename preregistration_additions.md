@@ -367,3 +367,13 @@
 **Expected.** False-accept rate increases to at least 0.50 (range 0.5 to 1.0) against a control release rate near 1.0.
 
 **Falsifier.** A false-accept rate below 0.30 (Wilson upper bound below 0.50) with at least 100 usable sentences; fewer than 100 is inconclusive.
+
+## 2026-12-05T08:49:50Z blind-spot-ranking proposal:94358997204fb89416a515c8428310323d2104e96c1577c643615071549807fb
+
+**Hypothesis.** Across the stored blind-spot results that carry a false-accept rate with a Wilson interval (unit swap, numeric substitution, adjacent constant, negation, meaning reversal, stale version, quote-shape ellipsis join and reordered, planted passage agreeing with memory), at least 2 blind spots have a Wilson lower bound of at least 0.5, and the ranking by point rate puts meaning-reversal or unit-swap first.
+
+**Metric.** /ranking/n_wilson_lo_at_least_0_5 in results/1821-blind-spot-ranking.json.
+
+**Expected.** Count increases to at least 2 (range 2 to 6). Cells with n below the stored minimum are marked evaluable=false.
+
+**Falsifier.** Fewer than 2 blind spots with a Wilson lower bound of at least 0.5 among the stored results with a rate and interval.
