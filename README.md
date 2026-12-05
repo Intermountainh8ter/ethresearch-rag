@@ -354,3 +354,12 @@ withholds 38 of 38 (rate 1.0, Wilson lower bound 0.908), the newline variant wit
 citation-before-period control withholds 0 of 38. Results:
 `results/1874-citation-placement-false-withhold.json`; reproduce with
 `python3 evals/run_citation_placement_false_withhold.py --seed 7 --out results/1874-citation-placement-false-withhold.json`.
+
+### Uncited trailing note (iteration 1875)
+
+`evals/run_trailing_note_false_withhold.py` appends an uncited note sentence to each true, released
+`NAME is <n>` answer (value of 10 or more), after a space or a newline. The pre-registered hypothesis (minimum
+uncited-tail false-withhold at least 0.90) is supported: the space variant withholds 38 of 38 (rate 1.0, Wilson
+lower bound 0.908), the newline variant withholds 38 of 38, and the parenthetical-citation control withholds 0 of 38.
+Results: `results/1875-trailing-note-false-withhold.json`; reproduce with
+`python3 evals/run_trailing_note_false_withhold.py --seed 7 --out results/1875-trailing-note-false-withhold.json`.

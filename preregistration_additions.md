@@ -437,3 +437,13 @@
 **Expected.** Minimum false-withhold rate across the after-period placements increases to at least 0.90 (range 0.9 to 1.0) against a before-period control false-withhold rate at most 0.05.
 
 **Falsifier.** A minimum after-period false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
+
+## 2026-12-05T13:45:27Z trailing-note-false-withhold proposal:ff9656f805bd6c7ab62f6da0b8c8d1a2484a392d96f761648e76606896e09bf2
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, a parenthetical citation 'NAME is <n> ([id]).' is released for at least 95% of at least 30 usable constants, while appending an uncited trailing note sentence ('NAME is <n> [id]. This is a protocol constant.' or the same note after a newline) makes the default verifier withhold at least 90% because the note sentence carries no citation.
+
+**Metric.** /trailing_note/min_false_withhold_rate_uncited_tail in results/1875-trailing-note-false-withhold.json.
+
+**Expected.** Minimum false-withhold rate across the uncited trailing-note variants increases to at least 0.90 (range 0.9 to 1.0) against a parenthetical-citation false-withhold rate of at most 0.05.
+
+**Falsifier.** A minimum uncited-tail false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
