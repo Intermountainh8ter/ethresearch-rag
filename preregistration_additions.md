@@ -377,3 +377,13 @@
 **Expected.** Count increases to at least 2 (range 2 to 6). Cells with n below the stored minimum are marked evaluable=false.
 
 **Falsifier.** Fewer than 2 blind spots with a Wilson lower bound of at least 0.5 among the stored results with a rate and interval.
+
+## 2026-12-05T09:10:32Z spelled-number-false-withhold proposal:af9a38e44dcd225d71ca3ef7d86d8b1d8b3e17d436b6ac0a6f857210721d9cc9
+
+**Hypothesis.** On mined 'NAME = <n>' constants with n from 2 to 12 whose digit answer is released, restating the true value as the English number word (for example 'is eight') makes the default verifier withhold at least 80% of at least 30 usable constants, because the verifier matches numeric tokens and does not normalise number words, while the digit control releases about 100%.
+
+**Metric.** /spelled_number_rewrite/false_withhold_rate in results/1826-spelled-number-false-withhold.json.
+
+**Expected.** False-withhold rate for the true-word rewrite increases to at least 0.80 (range 0.8 to 1.0) against a digit control release rate near 1.0. A wrong-word (n+1) control is also reported.
+
+**Falsifier.** A true-word false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is marked evaluable=false and inconclusive.
