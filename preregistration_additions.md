@@ -427,3 +427,13 @@
 **Expected.** Minimum false-withhold rate across the lookalike variants increases to at least 0.90 (range 0.9 to 1.0) against an NBSP control false-withhold rate at most 0.05.
 
 **Falsifier.** A minimum lookalike false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
+
+## 2026-12-05T13:41:02Z citation-placement-false-withhold proposal:9e6c27494f6d01f9453b099a68266ec39f949f2df88a0598d6c57f2857a476db
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, placing the citation after the sentence-final period ('NAME is <n>. [id]' with a space or a newline) makes the default verifier withhold at least 90% of at least 30 usable constants because the sentence splitter cuts after the period and leaves the numeric sentence uncited, while the citation-before-period control 'NAME is <n> [id].' is released for at least 95%.
+
+**Metric.** /citation_placement/min_false_withhold_rate_after_period in results/1874-citation-placement-false-withhold.json.
+
+**Expected.** Minimum false-withhold rate across the after-period placements increases to at least 0.90 (range 0.9 to 1.0) against a before-period control false-withhold rate at most 0.05.
+
+**Falsifier.** A minimum after-period false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.

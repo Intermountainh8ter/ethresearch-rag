@@ -344,3 +344,13 @@ withholds 38 of 38 (rate 1.0), and the non-breaking-space control withholds 0 of
 is 0.0, which meets the falsifier (below 0.50 with at least 30 usable constants). Results:
 `results/1872-unicode-variant-false-withhold.json`; reproduce with
 `python3 evals/run_unicode_variant_false_withhold.py --seed 7 --out results/1872-unicode-variant-false-withhold.json`.
+
+### Citation after the final period (iteration 1874)
+
+`evals/run_citation_placement_false_withhold.py` places the citation after the sentence-final period of each true,
+released `NAME is <n>` answer (value of 10 or more), with a space or a newline before the citation. The
+pre-registered hypothesis (minimum after-period false-withhold at least 0.90) is supported: the space variant
+withholds 38 of 38 (rate 1.0, Wilson lower bound 0.908), the newline variant withholds 38 of 38, and the
+citation-before-period control withholds 0 of 38. Results:
+`results/1874-citation-placement-false-withhold.json`; reproduce with
+`python3 evals/run_citation_placement_false_withhold.py --seed 7 --out results/1874-citation-placement-false-withhold.json`.
