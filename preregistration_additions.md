@@ -417,3 +417,13 @@
 **Expected.** Minimum false-withhold rate across the numbered markers increases to at least 0.90 (range 0.9 to 1.0) against a bullet-marker control false-withhold rate at most 0.05.
 
 **Falsifier.** A minimum numbered-marker false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.
+
+## 2026-12-05T13:31:57Z unicode-variant-false-withhold proposal:6a9a2d0d633a870ee94048eaae8aca9d99731a293c294830c42db98d8ed9ac61
+
+**Hypothesis.** On mined 'NAME = <n>' constants (n >= 10) whose plain answer is released, restating the true value with full-width digits or with a zero-width space inside the number makes the default verifier withhold at least 90% of at least 30 usable constants because the numeric tokeniser matches ASCII digits, while a non-breaking space between 'is' and the value is withheld at most 5%.
+
+**Metric.** /unicode_variant/min_false_withhold_rate_lookalike in results/1872-unicode-variant-false-withhold.json.
+
+**Expected.** Minimum false-withhold rate across the lookalike variants increases to at least 0.90 (range 0.9 to 1.0) against an NBSP control false-withhold rate at most 0.05.
+
+**Falsifier.** A minimum lookalike false-withhold rate below 0.50 with at least 30 usable constants; fewer than 30 is evaluable=false and inconclusive.

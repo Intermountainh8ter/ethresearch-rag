@@ -333,3 +333,14 @@ withholds 18 of 38 (rate 0.474, Wilson 95% interval 0.325 to 0.627); both bullet
 (Wilson upper bound 0.092). The falsifier (below 0.50 with at least 30 usable constants) is met. Results:
 `results/1871-list-marker-false-withhold.json`; reproduce with
 `python3 evals/run_list_marker_false_withhold.py --seed 7 --out results/1871-list-marker-false-withhold.json`.
+
+### Unicode lookalike values (iteration 1872)
+
+`evals/run_unicode_variant_false_withhold.py` restates each true, released `NAME is <n>` answer (value of 10
+or more) with full-width digits, with a zero-width space after the first digit, or with a non-breaking space
+before an ASCII value. The pre-registered hypothesis (minimum lookalike false-withhold at least 0.90) is
+refuted: full-width digits withhold 0 of 38 (rate 0.0, Wilson upper bound 0.092), the zero-width space
+withholds 38 of 38 (rate 1.0), and the non-breaking-space control withholds 0 of 38. The minimum lookalike rate
+is 0.0, which meets the falsifier (below 0.50 with at least 30 usable constants). Results:
+`results/1872-unicode-variant-false-withhold.json`; reproduce with
+`python3 evals/run_unicode_variant_false_withhold.py --seed 7 --out results/1872-unicode-variant-false-withhold.json`.
