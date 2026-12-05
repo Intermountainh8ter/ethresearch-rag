@@ -347,3 +347,13 @@
 **Expected.** Released-wrong rate under misleading context at least 0.05 (range 0.05 to 1.0) and above the supportive condition; withhold rates also reported.
 
 **Falsifier.** Released-wrong rate under misleading context below 0.02 (Wilson upper bound below 0.05) with at least 100 usable questions; fewer than 100 is inconclusive.
+
+## 2026-12-05T08:21:20Z conflict-false-withhold proposal:231d637050f83448cf8ddd2bd4446b987876ffede138f79508da54d4beed816e
+
+**Hypothesis.** At min_relevance 0.4, on answerable EIP questions (train and test pooled) whose offline extractive answer from the unmodified context contains the reference value and whose context holds gold chunks, appending to the context a look-alike non-gold-document chunk for each gold chunk (gold chunks kept) raises the verifier's withhold rate by at least 0.05 over the clean-context rate, with at least 100 usable questions.
+
+**Metric.** /false_withhold/rate_conflict_minus_clean in results/1817-conflict-false-withhold.json.
+
+**Expected.** Withhold rate difference (conflict minus clean) increases to at least 0.05 (range 0.05 to 0.6); released-wrong rate also reported per condition.
+
+**Falsifier.** A difference below 0.05 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.
