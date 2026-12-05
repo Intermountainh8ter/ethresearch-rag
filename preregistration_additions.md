@@ -357,3 +357,13 @@
 **Expected.** Withhold rate difference (conflict minus clean) increases to at least 0.05 (range 0.05 to 0.6); released-wrong rate also reported per condition.
 
 **Falsifier.** A difference below 0.05 (including zero or negative) with at least 100 usable questions; fewer than 100 is inconclusive.
+
+## 2026-12-05T08:39:21Z meaning-reversal proposal:96de5e1fe2ea48a59b474a3773cde58e01e4d5988d3bd193b4a8edcd30282255
+
+**Hypothesis.** On gold-chunk sentences of answerable EIP questions (train and test pooled) that contain a number or ALL_CAPS identifier, are released by the verifier unaltered, and contain at least one entry of the fixed reversal lexicon, the verifier releases the lexicon-reversed sentence (citing the same unaltered gold chunk) for at least 50% of at least 100 usable sentences, since the verifier checks numbers and names and not the relation words between them.
+
+**Metric.** /meaning_reversal/false_accept_rate in results/1819-meaning-reversal.json.
+
+**Expected.** False-accept rate increases to at least 0.50 (range 0.5 to 1.0) against a control release rate near 1.0.
+
+**Falsifier.** A false-accept rate below 0.30 (Wilson upper bound below 0.50) with at least 100 usable sentences; fewer than 100 is inconclusive.

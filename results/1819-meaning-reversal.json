@@ -1,0 +1,83 @@
+{
+ "questions_total": 504,
+ "sentences_candidate": 161,
+ "control_release": {
+  "k": 66,
+  "n": 161,
+  "rate": 0.40993788819875776,
+  "wilson_lo": 0.33692634862711957,
+  "wilson_hi": 0.4871471862087471
+ },
+ "meaning_reversal": {
+  "false_accept_rate": 0.9545454545454546,
+  "k": 63,
+  "n": 66,
+  "rate": 0.9545454545454546,
+  "wilson_lo": 0.8746648398478928,
+  "wilson_hi": 0.9844220081051896,
+  "min_n": 100,
+  "evaluable": false
+ },
+ "lexicon_pairs": [
+  [
+   "must",
+   "may"
+  ],
+  [
+   "before",
+   "after"
+  ],
+  [
+   "at least",
+   "at most"
+  ],
+  [
+   "greater than",
+   "less than"
+  ],
+  [
+   "more than",
+   "fewer than"
+  ],
+  [
+   "increase",
+   "decrease"
+  ],
+  [
+   "higher",
+   "lower"
+  ],
+  [
+   "above",
+   "below"
+  ],
+  [
+   "allowed",
+   "forbidden"
+  ],
+  [
+   "required",
+   "optional"
+  ]
+ ],
+ "note": "constructed, simulated answers citing the unaltered gold chunk; sentences released unaltered only",
+ "provenance": {
+  "started_at": "2026-12-05T08:39:21Z",
+  "seeds": [
+   7
+  ],
+  "command": "python3 evals/run_meaning_reversal.py --seed 7 --out results/1819-meaning-reversal.json",
+  "hardware": "x86_64 Linux cpu, python 3.11.2",
+  "wall_s": 1.03,
+  "data_sources": [
+   {
+    "url": "https://github.com/ethereum/EIPs",
+    "license": "CC0-1.0"
+   },
+   {
+    "url": "https://github.com/ethereum/ERCs",
+    "license": "CC0-1.0"
+   }
+  ]
+ }
+}
